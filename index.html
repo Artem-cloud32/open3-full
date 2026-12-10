@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>OPEN 3</title><link rel="stylesheet" href="style.css"><script src="https://telegram.org/js/telegram-web-app.js"></script></head>
+<body><div class="shell">
+<header class="top"><div class="brand">OPEN<span>3</span><small>ARCADE</small></div><div class="balance">🪙 <b id="coins">100</b></div></header>
+<section class="welcome"><div class="eyebrow">WELCOME TO THE GAME</div><h1>ОБИРАЙ.<br><span>ВІДКРИВАЙ.</span><br>ЗАРОБЛЯЙ.</h1><p>Знайди приховані символи серед дев'яти клітинок.</p></section>
+<section class="quick"><div><small>РЕЙТИНГ</small><b id="points">0</b></div><div><small>РАУНДИ</small><b id="rounds">0</b></div><div><small>ДОДАТКОВІ</small><b id="extra">0</b></div></section>
+<nav class="tabs"><button class="tab active" data-page="game">ГРА</button><button class="tab" data-page="shop">МАГАЗИН</button><button class="tab" data-page="leaderboard">ТОП</button><button class="tab" data-page="profile">ПРОФІЛЬ</button></nav>
+<main>
+<section class="page active" id="page-game"><div class="panel"><div class="panel-title"><b>ІГРОВЕ ПОЛЕ</b><span id="roundStatus">ГОТОВИЙ ДО ГРИ</span></div><div class="grid" id="grid"></div><div class="result" id="result">Натисни кнопку, щоб почати раунд.</div><button class="main-btn" id="play">ПОЧАТИ ГРУ</button><button class="secondary" id="stars">+5 СПРОБ ЗА 25 ⭐</button><div class="note" id="timerNote">Одна безкоштовна спроба кожні 6 годин.</div></div></section>
+<section class="page" id="page-shop"><div class="section-head"><h2>МАГАЗИН СКІНІВ</h2><p>Збирай стилі та обирай свій вигляд.</p></div><div class="skin-grid" id="skins"></div></section>
+<section class="page" id="page-leaderboard"><div class="section-head"><h2>ЛІДЕРИ</h2><p>Хто набрав найбільше очок?</p></div><div class="panel" id="leaders">Завантаження рейтингу…</div></section>
+<section class="page" id="page-profile"><div class="section-head"><h2>ПРОФІЛЬ ГРАВЦЯ</h2><p id="playerName">Гравець</p></div><div class="profile-card"><div class="avatar">✦</div><h3 id="profileName">Гравець</h3><div class="profile-stats"><div><b id="pRounds">0</b><small>РАУНДИ</small></div><div><b id="pHits">0</b><small>ЗБІГИ</small></div><div><b id="pPoints">0</b><small>ОЧКИ</small></div></div><p class="note">Твій прогрес зберігається на сервері цього проєкту.</p></div></section>
+</main><footer>OPEN 3 <span>PLAY SMART</span></footer></div><div class="toast" id="toast"></div><script src="app.js"></script></body></html>
