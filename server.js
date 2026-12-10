@@ -10,7 +10,6 @@ const root = path.dirname(fileURLToPath(import.meta.url));
 const publicDir = root;
 const dataFile = path.join(root, "data.json");
 const BOT_TOKEN = process.env.BOT_TOKEN || "";
-const BOT_TOKEN = process.env.BOT_TOKEN || "";
 const app = express();
 app.use(express.json());
 const fresh = { users: {}, rounds: [], payments: [] };
