@@ -9,9 +9,6 @@ dotenv.config();
 const root = path.dirname(fileURLToPath(import.meta.url));
 const publicDir = root;
 const dataFile = path.join(root, "data.json");
-const publicDir = path.join(root, "public");
-const dataFile = path.join(root, "data.json");
-const PORT = Number(process.env.PORT || 3000);
 const BOT_TOKEN = process.env.BOT_TOKEN || "";
 
 const fresh = { users: {}, rounds: [], payments: [] };
